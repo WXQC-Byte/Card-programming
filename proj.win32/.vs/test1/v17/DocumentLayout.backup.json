@@ -1,0 +1,266 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\cocos_projects\\test1\\proj.win32\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{76A39BB2-9B84-4C65-98A5-654D86B86F2A}|test1.vcxproj|D:\\cocos_projects\\test1\\proj.win32\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{76A39BB2-9B84-4C65-98A5-654D86B86F2A}|test1.vcxproj|solutionrelative:main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76A39BB2-9B84-4C65-98A5-654D86B86F2A}|test1.vcxproj|D:\\cocos_projects\\test1\\Classes\\controllers\\GameController.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98A51BA8-FC3A-415B-AC8F-8C7BD464E93E}|..\\cocos2d\\cocos\\2d\\libcocos2d.vcxproj|D:\\cocos_projects\\test1\\cocos2d\\cocos\\2d\\CCSprite.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76A39BB2-9B84-4C65-98A5-654D86B86F2A}|test1.vcxproj|D:\\cocos_projects\\test1\\Classes\\configs\\models\\CardResConfig.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98A51BA8-FC3A-415B-AC8F-8C7BD464E93E}|..\\cocos2d\\cocos\\2d\\libcocos2d.vcxproj|D:\\cocos_projects\\test1\\cocos2d\\cocos\\2d\\CCScene.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76A39BB2-9B84-4C65-98A5-654D86B86F2A}|test1.vcxproj|D:\\cocos_projects\\test1\\Classes\\AppDelegate.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76A39BB2-9B84-4C65-98A5-654D86B86F2A}|test1.vcxproj|D:\\cocos_projects\\test1\\Classes\\AppDelegate.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76A39BB2-9B84-4C65-98A5-654D86B86F2A}|test1.vcxproj|D:\\cocos_projects\\test1\\proj.win32\\main.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{76A39BB2-9B84-4C65-98A5-654D86B86F2A}|test1.vcxproj|solutionrelative:main.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76A39BB2-9B84-4C65-98A5-654D86B86F2A}|test1.vcxproj|D:\\cocos_projects\\test1\\Classes\\services\\GameModelGenerator.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76A39BB2-9B84-4C65-98A5-654D86B86F2A}|test1.vcxproj|D:\\cocos_projects\\test1\\Classes\\views\\GameView.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76A39BB2-9B84-4C65-98A5-654D86B86F2A}|test1.vcxproj|D:\\COCOS_PROJECTS\\TEST1\\COCOS2D\\COCOS\\COCOS2D.H||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76A39BB2-9B84-4C65-98A5-654D86B86F2A}|test1.vcxproj|D:\\cocos_projects\\test1\\Classes\\configs\\models\\CardResConfig.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76A39BB2-9B84-4C65-98A5-654D86B86F2A}|test1.vcxproj|D:\\cocos_projects\\test1\\Classes\\views\\TrayView.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\cocos_projects\\test1\\Resources\\levels\\level1.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3822e751-eb69-4b0e-b301-595a9e4c74d5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:8:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:7:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CCSprite.cpp",
+              "DocumentMoniker": "D:\\cocos_projects\\test1\\cocos2d\\cocos\\2d\\CCSprite.cpp",
+              "RelativeDocumentMoniker": "..\\cocos2d\\cocos\\2d\\CCSprite.cpp",
+              "ToolTip": "D:\\cocos_projects\\test1\\cocos2d\\cocos\\2d\\CCSprite.cpp",
+              "RelativeToolTip": "..\\cocos2d\\cocos\\2d\\CCSprite.cpp",
+              "ViewState": "AgIAAPQEAAAAAAAAAAAQwPQEAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-01T06:29:50.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "level1.json",
+              "DocumentMoniker": "D:\\cocos_projects\\test1\\Resources\\levels\\level1.json",
+              "RelativeDocumentMoniker": "..\\Resources\\levels\\level1.json",
+              "ToolTip": "D:\\cocos_projects\\test1\\Resources\\levels\\level1.json",
+              "RelativeToolTip": "..\\Resources\\levels\\level1.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-29T09:00:04.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CardResConfig.cpp",
+              "DocumentMoniker": "D:\\cocos_projects\\test1\\Classes\\configs\\models\\CardResConfig.cpp",
+              "RelativeDocumentMoniker": "..\\Classes\\configs\\models\\CardResConfig.cpp",
+              "ToolTip": "D:\\cocos_projects\\test1\\Classes\\configs\\models\\CardResConfig.cpp",
+              "RelativeToolTip": "..\\Classes\\configs\\models\\CardResConfig.cpp",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-01T07:17:20.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CCScene.cpp",
+              "DocumentMoniker": "D:\\cocos_projects\\test1\\cocos2d\\cocos\\2d\\CCScene.cpp",
+              "RelativeDocumentMoniker": "..\\cocos2d\\cocos\\2d\\CCScene.cpp",
+              "ToolTip": "D:\\cocos_projects\\test1\\cocos2d\\cocos\\2d\\CCScene.cpp",
+              "RelativeToolTip": "..\\cocos2d\\cocos\\2d\\CCScene.cpp",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAAAIUAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-01T06:32:47.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "D:\\cocos_projects\\test1\\proj.win32\\main.cpp",
+              "RelativeDocumentMoniker": "main.cpp",
+              "ToolTip": "D:\\cocos_projects\\test1\\proj.win32\\main.cpp",
+              "RelativeToolTip": "main.cpp",
+              "ViewState": "AgIAABkAAAAAAAAAAAAmwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-29T06:50:04.418Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppDelegate.h",
+              "DocumentMoniker": "D:\\cocos_projects\\test1\\Classes\\AppDelegate.h",
+              "RelativeDocumentMoniker": "..\\Classes\\AppDelegate.h",
+              "ToolTip": "D:\\cocos_projects\\test1\\Classes\\AppDelegate.h",
+              "RelativeToolTip": "..\\Classes\\AppDelegate.h",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAkwCgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-05-01T05:21:56.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDelegate.cpp",
+              "DocumentMoniker": "D:\\cocos_projects\\test1\\Classes\\AppDelegate.cpp",
+              "RelativeDocumentMoniker": "..\\Classes\\AppDelegate.cpp",
+              "ToolTip": "D:\\cocos_projects\\test1\\Classes\\AppDelegate.cpp",
+              "RelativeToolTip": "..\\Classes\\AppDelegate.cpp",
+              "ViewState": "AgIAABMAAAAAAAAAAAAWwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-30T23:51:44.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "main.h",
+              "DocumentMoniker": "D:\\cocos_projects\\test1\\proj.win32\\main.h",
+              "RelativeDocumentMoniker": "main.h",
+              "ToolTip": "D:\\cocos_projects\\test1\\proj.win32\\main.h",
+              "RelativeToolTip": "main.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-05-01T05:22:07.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GameController.cpp",
+              "DocumentMoniker": "D:\\cocos_projects\\test1\\Classes\\controllers\\GameController.cpp",
+              "RelativeDocumentMoniker": "..\\Classes\\controllers\\GameController.cpp",
+              "ToolTip": "D:\\cocos_projects\\test1\\Classes\\controllers\\GameController.cpp",
+              "RelativeToolTip": "..\\Classes\\controllers\\GameController.cpp",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAmwKkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-01T05:05:34.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GameModelGenerator.cpp",
+              "DocumentMoniker": "D:\\cocos_projects\\test1\\Classes\\services\\GameModelGenerator.cpp",
+              "RelativeDocumentMoniker": "..\\Classes\\services\\GameModelGenerator.cpp",
+              "ToolTip": "D:\\cocos_projects\\test1\\Classes\\services\\GameModelGenerator.cpp",
+              "RelativeToolTip": "..\\Classes\\services\\GameModelGenerator.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-01T03:40:18.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "cocos2d.h",
+              "DocumentMoniker": "D:\\cocos_projects\\test1\\cocos2d\\cocos\\cocos2d.h",
+              "RelativeDocumentMoniker": "..\\cocos2d\\cocos\\cocos2d.h",
+              "ToolTip": "D:\\cocos_projects\\test1\\cocos2d\\cocos\\cocos2d.h",
+              "RelativeToolTip": "..\\cocos2d\\cocos\\cocos2d.h",
+              "ViewState": "AgIAAB0BAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-30T23:36:09.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CardResConfig.h",
+              "DocumentMoniker": "D:\\cocos_projects\\test1\\Classes\\configs\\models\\CardResConfig.h",
+              "RelativeDocumentMoniker": "..\\Classes\\configs\\models\\CardResConfig.h",
+              "ToolTip": "D:\\cocos_projects\\test1\\Classes\\configs\\models\\CardResConfig.h",
+              "RelativeToolTip": "..\\Classes\\configs\\models\\CardResConfig.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-30T23:20:48.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GameView.cpp",
+              "DocumentMoniker": "D:\\cocos_projects\\test1\\Classes\\views\\GameView.cpp",
+              "RelativeDocumentMoniker": "..\\Classes\\views\\GameView.cpp",
+              "ToolTip": "D:\\cocos_projects\\test1\\Classes\\views\\GameView.cpp",
+              "RelativeToolTip": "..\\Classes\\views\\GameView.cpp",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAEUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-30T15:26:01.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TrayView.cpp",
+              "DocumentMoniker": "D:\\cocos_projects\\test1\\Classes\\views\\TrayView.cpp",
+              "RelativeDocumentMoniker": "..\\Classes\\views\\TrayView.cpp",
+              "ToolTip": "D:\\cocos_projects\\test1\\Classes\\views\\TrayView.cpp",
+              "RelativeToolTip": "..\\Classes\\views\\TrayView.cpp",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAiwK0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-30T15:16:08.813Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
